@@ -1,0 +1,20 @@
+deepseek thread on how to manuveur in github: GitHub Terraform Course Repository Overview
+
+PS C:\Users\jacki\Downloads\Homelab\devops-directive-terraform-course> git remote -v
+origin  https://github.com/zhuzij/devops-directive-terraform-course.git (fetch)
+origin  https://github.com/zhuzij/devops-directive-terraform-course.git (push)
+upstream        https://github.com/sidpalas/devops-directive-terraform-course.git (fetch)
+upstream        https://github.com/sidpalas/devops-directive-terraform-course.git (push)
+PS C:\Users\jacki\Downloads\Homelab\devops-directive-terraform-course> git fetch upstream
+
+常见变体
+bash
+# 1. 从特定分支创建（不从当前分支）
+git checkout -b new-branch existing-branch
+
+# 2. 先创建分支，稍后切换（两步法）
+git branch practice/lesson-2    # 只创建，不切换
+git checkout practice/lesson-2  # 再切换
+
+# 3. 使用更短的别名
+git switch -c practice/lesson-3  # Git 2.23+ 的新命令
