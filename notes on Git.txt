@@ -7,6 +7,24 @@ upstream        https://github.com/sidpalas/devops-directive-terraform-course.gi
 upstream        https://github.com/sidpalas/devops-directive-terraform-course.git (push)
 PS C:\Users\jacki\Downloads\Homelab\devops-directive-terraform-course> git fetch upstream
 
+课程学习工作流
+bash
+# 开始学习新章节前：
+git checkout main                # 确保在干净的起点
+git pull upstream main           # 获取课程更新
+git checkout -b practice/lesson-X  # 创建本章练习分支
+
+# 学习过程中：
+# 在 VS Code 中编辑代码
+# 经常提交保存
+
+# 完成章节后：
+git push origin practice/lesson-X  # 推送到你的 GitHub
+
+# 开始下一章：
+git checkout main                # 回到起点
+git checkout -b practice/lesson-Y  # 新分支
+
 常见变体
 bash
 # 1. 从特定分支创建（不从当前分支）
@@ -18,3 +36,20 @@ git checkout practice/lesson-2  # 再切换
 
 # 3. 使用更短的别名
 git switch -c practice/lesson-3  # Git 2.23+ 的新命令
+
+Push new branch to upstream：按照提示操作（推荐）
+一次性推送并设置
+bash
+git push origin HEAD
+# 或
+git push origin practice/lesson-1
+
+or
+git push --set-upstream origin practice/lesson-1
+或简写：
+
+bash
+git push -u origin practice/lesson-1
+
+# 查看分支信息
+git branch -vv
