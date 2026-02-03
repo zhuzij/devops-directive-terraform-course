@@ -1,0 +1,12 @@
+方法 B：手动安装
+powershell
+# 1. 从官网下载：https://www.terraform.io/downloads
+# 2. 解压到 C:\terraform（或其他目录）
+# 3. 添加环境变量：
+#    - 右键"此电脑" → 属性 → 高级系统设置 → 环境变量
+#    - 在"系统变量"找到 Path，编辑，添加 C:\terraform
+# 4. 重启 PowerShell，验证：
+terraform --version
+方法 C：使用 Winget（Windows 11/10 内置）
+powershell
+winget install HashiCorp.Terraform

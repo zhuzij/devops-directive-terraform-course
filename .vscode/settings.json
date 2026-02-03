@@ -1,0 +1,20 @@
+{
+    "[terraform]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true
+    },
+    "terraform.languageServer": {
+        "enabled": true,
+        "args": [
+            "serve"
+        ]
+    },
+    "terraform.experimentalFeatures": {
+        "validateOnSave": true,
+        "prefillRequiredFields": true
+    },
+    "files.associations": {
+        "*.tfvars": "terraform",
+        "*.tf.json": "terraform"
+    }
+}
